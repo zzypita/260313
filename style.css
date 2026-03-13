@@ -1,0 +1,26 @@
+*{
+    border: solid 1px black;
+    font-size: 20px;
+    
+    
+}
+h1{
+    font-size: 50px;
+    background-color: brown;
+}
+
+.card{
+    border: solid 1px rgb(26, 24, 135);
+    background-color: rgb(86, 230, 9);
+    width: 800px;
+    display:flex;
+}
+
+.left{
+    width: 30%;
+   background-color: aqua;
+}
+
+.right{
+    width: 70%;
+}
